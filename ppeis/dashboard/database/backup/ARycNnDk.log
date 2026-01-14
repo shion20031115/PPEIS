@@ -1,0 +1,7 @@
+2016.02.14 04:32:25	1	Start import DB `db_ppeis`
+2016.02.14 04:32:25	1	File: db_ppeis_2015-01-07_08-30-04.sql
+2016.02.14 04:32:25	1	Set connection encoding: `binary`
+2016.02.14 04:32:25	1	Import table `tbl_accounts`
+2016.02.14 04:32:25	1	Import table `tbl_employee`
+2016.02.14 04:32:26	1	Import table `tbl_items`
+2016.02.14 04:32:28	4	MySQL Error: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near \'\' at line 1 (C:\\wamp\\www\\FINAL\\dashboard\\database\\index.php:1594)

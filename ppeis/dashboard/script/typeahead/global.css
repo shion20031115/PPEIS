@@ -1,0 +1,31 @@
+.tt-input:focus{
+	outline: none;
+}
+.tt-dropdown-menu{
+	background: #fff;
+	border-bottom: 1px solid #cacaca;
+	padding: 0;
+	margin-top: -10px;
+	font-size: 12px;
+	width: 610px; /* Must be the same with the size of .input_box @ style .css */
+}
+.tt-input-dropdown-menu{
+	width: 100%;
+	border: 1px solid #abb;
+	border-top: 0;
+	padding: 0;
+}
+.tt-suggestion{
+	padding: 5px 10px;
+	margin: 0;
+	cursor: pointer;
+}
+.tt-suggestion p{
+	margin: 5px 0;
+}
+.tt-suggestion.tt-cursor{
+	background: #efefef;
+}
+.tt-hint{
+	color: #888;
+}
